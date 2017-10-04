@@ -23,23 +23,23 @@ _Gazing at the scaly creature, the Asherog recognizes it as a race created by th
 * The Suronian card is destroyed.
 
 **Asherog vs Leonid**
-The Asherog grimaces at the sight of the feline creature and its ostentatious mane, then chuckles at some grim thought occuring in its head.  Without reason or warning the Asherog reduces the creature to dissipating ashes in an instantaneous violet-flash.
+_The Asherog grimaces at the sight of the feline creature and its ostentatious mane, then chuckles at some grim thought occuring in its head.  Without reason or warning the Asherog reduces the creature to dissipating ashes in an instantaneous violet-flash._
 * Leonid card is destroyed.
 
 **Asherog vs Benus**
-A tall and purple alien in pointy armor crosses your path.  You instantly think the creature is “an asshole” compensating for something with its overly edgy armor.  The alien starts laughing, and you feel insulted.  So you start screaming various things about its reproductive organs, before you cease to exist.
+_A tall and purple alien in pointy armor crosses your path.  You instantly think the creature is “an asshole” compensating for something with its overly edgy armor.  The alien starts laughing, and you feel insulted.  So you start screaming various things about its reproductive organs, before you cease to exist._
 * Benus card is destroyed
 
 **Asherog vs Buzari**
-You stare at the star god, and its eyes of judgement.  You have learned that anything can be bought with a price.  You offer it the riches of your enormous lifespan.  It nods, as if momentarily impressed.  Then it suddenly frowns.  The Asherog pinches the fabric of space time in the space of the red alien, and erases it from said space.
+_You stare at the star god, and its eyes of judgement.  You have learned that anything can be bought with a price.  You offer it the riches of your enormous lifespan.  It nods, as if momentarily impressed.  Then it suddenly frowns.  The Asherog pinches the fabric of space time in the space of the red alien, and erases it from said space._
 * Buzari card is destroyed.
 
 **Asherog vs Charn**
-You sense a powerful presence.  You try to read it.  You try to read it’s mind.  But its mind is such chaos, it is too much for you, you are overloading.  There in horror, you realize it is a demon from the stars.  A devourer.  You suddenly stop thinking. . . . The Asherog stares at grey-skinned, eyeless creature.  Deciding if it deserves to be destroyed.  Whether it was created naturally or if it was genetically engineered.  Before the Asherog could make a decision, the eyeless alien’s head suddenly explodes.  The Asherog shrugs.
+_You sense a powerful presence.  You try to read it.  You try to read it’s mind.  But its mind is such chaos, it is too much for you, you are overloading.  There in horror, you realize it is a demon from the stars.  A devourer.  You suddenly stop thinking. . . . The Asherog stares at grey-skinned, eyeless creature.  Deciding if it deserves to be destroyed.  Whether it was created naturally or if it was genetically engineered.  Before the Asherog could make a decision, the eyeless alien’s head suddenly explodes.  The Asherog shrugs._
 * Charn card destroyed.
 
 **Asherog vs Arka**
-The Asherog listened patiently about the stories the Arka had to offer.  Upon receiving knowledge of various races created by the Astrens they inquired on their locations.  After getting what they needed, they destroyed the Arka.
+_The Asherog listened patiently about the stories the Arka had to offer.  Upon receiving knowledge of various races created by the Astrens they inquired on their locations.  After getting what they needed, they destroyed the Arka._
 * The player who played the Arka card has 3 additional races removed from his deck permanently.
 * The Arka card is destroyed.
 
@@ -55,6 +55,14 @@ _* Benusi can defeat every other card accept astren and asherog_
 * If it meets an Asherog it rerolls.
 * If it meets an astren again the benusi is stripped of its power and the following text plays.
 _Seeing how it’s creation abused his power.  The Astren strips the Benusi of his godhood._
+
+**Astren vs Everything else.**
+A strange creature crosses your path.  An alien dressed in arcane robes.  It is without ship, yet it stands (if standing was possible) out in open space.  It stares at you with four eyes burning like long-living stars.  Your ship is scanned, you feel light violate every cell of your body.  Once the sensation is over the Astren disappears.
+* If no card has been destroyed, nothing happens
+* resurrect a random destroyed card
+
+**SURONIAN INTERACTIONS**
+
 
 
 

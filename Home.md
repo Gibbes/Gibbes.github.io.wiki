@@ -60,6 +60,11 @@ _Seeing how it’s creation abused his power.  The Astren strips the Benusi of h
 _Two star angels cross paths.  At long last, with great joy, a long lost friend, found again.  The angels embrace.  As they gaze into each others eyes, the plans of genesis cycle through their heads.  It is time to find the other Astrens, and to birth a new generation of sentient forms._
 * Revive all destroyed cards.
 
+**Astren vs Suronian**
+The Astren crosses paths with a warrior.  The warrior recognizes his creator.  He approaches the exalted alien with slow breathtaking step.  He casts aside his weapons and takes a knee and lowers his head.  The Suronian bowed.  He bowed without a fight, without a challenge, it is pure and unconditional respect.  The Astren is proud of it's child for being the warrior it was made to be.
+* Suronian player gets 2HP
+
+
 **Astren vs Everything else.**
 _A strange creature crosses your path.  An alien dressed in arcane robes.  It is without ship, yet it stands (if standing was possible) out in open space.  It stares at you with four eyes burning like long-living stars.  Your ship is scanned, you feel light violate every cell of your body.  Once the sensation is over the Astren disappears._
 * If no card has been destroyed, nothing happens
@@ -126,7 +131,8 @@ _Two oasis ships converge on the void.  Two drifting markets connect: fuse toget
 * Both Buzari Players gain 5HP
 
 **Buzari vs Benus**
-_A Benusi rolls into a Buzarian Market-Ship.  Creatures from across the Galaxy begin unloading his precious shipment.  An opulent Buzari covered in silks and jewels approaches the stocky trucker.  The shipment came earlier than expected and the customer is quite impressed.  "this is for your trouble."_
+_A Benusi rolls into a Buzarian Market-Ship.  Creatures from across the Galaxy begin unloading his precious shipment.  An opulent Buzari covered in silks and jewels approaches the stocky trucker.  The shipment came earlier than expected and the customer is quite impressed.  "how do you do it?" asked the Buzari._
+_"I don't sleep." replied the Benusi._
 * Benus player gives his card to Buzari player who recieves 5 HP
 
 **Buzari vs Charn**

@@ -185,7 +185,7 @@ _I am the God of all Walrus_
 * Benusi always wins
 * Benusi rerolls on Asherog.
 
-CHARN INTERACTIONS
+**CHARN INTERACTIONS**
 
 **Charn vs Charn**
 _The charn can read minds through electro-receptors in their snouts._
@@ -195,7 +195,7 @@ _The charn can read minds through electro-receptors in their snouts._
 _Charn can read minds, they discover the Thuvix intentions to pilfer parts from their ship._
 * Thuvix loses 1HP
 
-THUVIX INTERACTIONS
+**THUVIX INTERACTIONS**
 
 **Thuvix vs Thuvix**
 _Two Thuvix, tamper with the fusion core of a space station on an asteroid belt.  However, two Thuvix can never agree on the same thing.  In there bickering and tampering, the disconnect the coolant from the fusion core, and the station goes supernova_

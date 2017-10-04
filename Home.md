@@ -56,15 +56,25 @@ _* Benusi can defeat every other card accept astren and asherog_
 * If it meets an astren again the benusi is stripped of its power and the following text plays.
 _Seeing how it’s creation abused his power.  The Astren strips the Benusi of his godhood._
 
+**Astren vs Astren**
+_Two star angels cross paths.  At long last, with great joy, a long lost friend, found again.  The angels embrace.  As they gaze into each others eyes, the plans of genesis cycle through their heads.  It is time to find the other Astrens, and to birth a new generation of sentient forms._
+* Revive all destroyed cards.
+
 **Astren vs Everything else.**
-A strange creature crosses your path.  An alien dressed in arcane robes.  It is without ship, yet it stands (if standing was possible) out in open space.  It stares at you with four eyes burning like long-living stars.  Your ship is scanned, you feel light violate every cell of your body.  Once the sensation is over the Astren disappears.
+_A strange creature crosses your path.  An alien dressed in arcane robes.  It is without ship, yet it stands (if standing was possible) out in open space.  It stares at you with four eyes burning like long-living stars.  Your ship is scanned, you feel light violate every cell of your body.  Once the sensation is over the Astren disappears._
 * If no card has been destroyed, nothing happens
 * resurrect a random destroyed card
 
 **SURONIAN INTERACTIONS**
 
+**Suronian vs. Rachnians**
+_In a free space port.  The Suronian walks into a bar, looking for hire.  He’s a mercenary looking for gold.  He meets a bug like alien with a big fuzzy beard.“How about you join my crew for a bit of fair share,” said the Rachnian.  The Suronian drunk to their deal._
+* The Rachnian player gains an extra Suronian card.
+* The Suronian player gains 5 health.
 
-
+Suronian vs. Suronian
+_Two Suronians cross paths.  They are strangers to each other.  And they may have not seen another Suronian for a long vagrancy if they are wandering mercenaries.  To honor their culture, they duel, not to the death_
+* Both Suronian players lose 1 hp
 
 
 

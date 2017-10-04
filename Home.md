@@ -2,6 +2,8 @@
 
 All hail the Benusi.
 
+**ASHEROG INTERACTIONS**
+
 **Asherog vs Asherog**
 _At long last, on the cold black sea, the destroyer meets a destroyer.  The Asherog have crossed paths with their partner.  They invite each other to a dance.  A death dance.  A destruction ritual.  In their love, the shall shatter the galaxies._
 * All cards are destroyed.
@@ -42,8 +44,19 @@ The Asherog listened patiently about the stories the Arka had to offer.  Upon re
 * The Arka card is destroyed.
 
 **Asherog vs Thuvix**
-The Asherog rides into a asteroid belt with nothing but himself.  Like a ghost or a specter.  Like an omen.  He sees the ape-like forms skimmering in the darkness.  The Thuvix try to hide, but the Asherog can smell their life signatures.  The Asherog burns a wide hole into the belt.
+_The Asherog rides into a asteroid belt with nothing but himself.  Like a ghost or a specter.  Like an omen.  He sees the ape-like forms skimmering in the darkness.  The Thuvix try to hide, but the Asherog can smell their life signatures.  The Asherog burns a wide hole into the belt._
 * Destroy Thuvix
+
+**ASTREN INTERACTIONS**
+
+**Astren vs Benusi**
+_A Star-Angel comes across a lone-trucker.  A Benusi, an Astren creation.  Taking pity on the Benusi’s plight, the Astren bestows upon it great gifts beyond the creature’s comprehension, making the Benusi godlike._
+_* Benusi can defeat every other card accept astren and asherog_
+* If it meets an Asherog it rerolls.
+* If it meets an astren again the benusi is stripped of its power and the following text plays.
+_Seeing how it’s creation abused his power.  The Astren strips the Benusi of his godhood._
+
+
 
 
 

@@ -125,11 +125,11 @@ _Leonids believe they are the superior people, the guardians of good and purity.
 _Two oasis ships converge on the void.  Two drifting markets connect: fuse together, and a great trade -a great barter of commerce and material things cycles through the Buzarian vessels.  "Shall we trade friend?" say the Buzari, as items across the cosmos are peddled between the floating cities._
 * Both Buzari Players gain 5HP
 
-Buzari vs Benus
-_A Buzari contacts a Benusi from across the solar system.  "I need you to ship these to the far reaches of the Galaxy.  It'll be worth your trouble."_
+**Buzari vs Benus**
+_A Benusi rolls into a Buzarian Market-Ship.  Creatures from across the Galaxy begin unloading his precious shipment.  An opulent Buzari covered in silks and jewels approaches the stocky trucker.  The shipment came earlier than expected and the customer is quite impressed.  "this is for your trouble."_
 * Benus player gives his card to Buzari player who recieves 5 HP
 
-Buzari vs Charn
+**Buzari vs Charn**
 _"What can I sell you friend?  How about this Thangorian silk, it feels nice doesn’t it?  Almost like air.  Many Thangorians will die for this silk, many have probably already.  It's why its so expensive."_
 * Buzari gains 1 HP
 
@@ -141,7 +141,7 @@ _"Looking for anything specific?  Here look at this gem.  It was mined from the 
 _"No I’m sorry, I don’t think I care gravity-generators in my store.  I do sell these carpets that manipulate gravitational waves to levitate however."_
 * Buzari gains 1hp.
 
-Buzari vs Rachnian
+**Buzari vs Rachnian**
 _The pirates waited for the a Trader to wander into their clutches.  Hoping one would be foolish enough to wander into unwatched, unmonitered pockets of the trade-routes.  One such Buzari, young and naïve, new to business and without men for hire found himself surounded by Pirates.  Lost are his riches._
 * Buzari loses 5HP
 * Rachnian gains 5HP
@@ -192,12 +192,12 @@ _The charn can read minds through electro-receptors in their snouts._
 * Both players gain 1hp
 
 **Charn vs Thuvix**
-_Charn can read minds, they discover the Thuvix intentions to pilfer parts from their ship._
-* Thuvix loses 1HP
+_Charn can read minds, they discover the Thuvix intentions to pilfer parts from their ship.  Using telepathic suggestion, they dissuade the Thuvix from tampering with their ship, and instead "convinces" them to give a premium tune up to the vessel._
+* Charn player gains 2HP
 
 **THUVIX INTERACTIONS**
 
 **Thuvix vs Thuvix**
-_Two Thuvix, tamper with the fusion core of a space station on an asteroid belt.  However, two Thuvix can never agree on the same thing.  In there bickering and tampering, the disconnect the coolant from the fusion core, and the station goes supernova_
-* Both players lose 10hp
+_Two Thuvix, tamper with the fusion core of a space station on an asteroid belt.  However, two Thuvix can never agree on the same thing.  In their bickering and tampering, they disconnect the coolant from the fusion core, and the station goes supernova_
+* Both players lose 10hp.
 

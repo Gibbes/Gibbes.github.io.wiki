@@ -61,9 +61,12 @@ _Two star angels cross paths.  At long last, with great joy, a long lost friend,
 * Revive all destroyed cards.
 
 **Astren vs Suronian**
-The Astren crosses paths with a warrior.  The warrior recognizes his creator.  He approaches the exalted alien with slow breathtaking step.  He casts aside his weapons and takes a knee and lowers his head.  The Suronian bowed.  He bowed without a fight, without a challenge, it is pure and unconditional respect.  The Astren is proud of it's child for being the warrior it was made to be.
+_The Astren crosses paths with a warrior.  The warrior recognizes his creator.  He approaches the exalted alien with slow breathtaking step.  He casts aside his weapons and takes a knee and lowers his head.  The Suronian bowed.  He bowed without a fight, without a challenge, it is pure and unconditional respect.  The Astren is proud that it's child was being the warrior it was made to be._
 * Suronian player gets 2HP
 
+**Astren vs Charn**
+_The Charn feels a revitalizing presence.  He senses a divinity, he recognizes the frequencies of his creators.  An Astren stood before him.  The curious charn probed the mind of his creator.  It was chaos, yet the Charn was an adept telepath and could make some sense of it.  All he could sense was pride.  The creator was proud.  At first the Charn felt blessed by this, but in further probing he realized though the masters were proud, it was not proud of him, it was more proud of itself for creating such an interesting creature._
+* Charn player loses 1HP
 
 **Astren vs Everything else.**
 _A strange creature crosses your path.  An alien dressed in arcane robes.  It is without ship, yet it stands (if standing was possible) out in open space.  It stares at you with four eyes burning like long-living stars.  Your ship is scanned, you feel light violate every cell of your body.  Once the sensation is over the Astren disappears._

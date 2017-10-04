@@ -162,4 +162,42 @@ _Usually there is only one Rachnian allowed on one ship at a time.  And usually 
 * If you choose lovers.  The rachnians fly off with each other and they will be removed from both decks.
 * If you choose fight.  Then they roll for winner (50%).  Winner beats the other card/destroys it.
 
+**BENUSI INTERACTIONS**
+
+**Benusi vs Benusi**
+_The two Benusi argue about who is the better space trucker.  The Benusi decide to race.  In their pride to  beat each other they crash, spilling their shipment everywhere._
+* Both players suffer 3HP loss.
+
+**Benusi vs Thuvix**
+_The Benusi stops at a fueling station, run by Thuvix.  The Benusi is very rude to the Thuvix so they sabatoge the Benusi’s grav generator, causing his shipment to bounce all over the place, possibly damaging them._
+* The Benus player loses 2HP
+
+**Benusi vs Charn**
+_The Benusi meets a Charn at a space station.  The Benusi asks the Charn to look him in the eye, but then realizes the Charn don’t have any eyes.  Insulted, the Charn reveals a smile full of razor sharp teeth.  The Benusi walks away very slowly._
+* Benus player loses 1HP
+
+**Benusi vs Arka**
+_A Benusi picks up an Arkan hitchhiker.  On the long journey, the Arka would talk nonstop about the creation and history of solar systems as well as many wars fought on it.  The lecture is non-stop and the Benusi feels like flying into the next available star.  Luckily the Benusi finds another star-station and ditches the Arka there._
+* Benusi loses 1HP
+
+**Benusi God vs Everything but Astren**
+_I am the God of all Walrus_
+* Benusi always wins
+* Benusi rerolls on Asherog.
+
+CHARN INTERACTIONS
+
+**Charn vs Charn**
+_The charn can read minds through electro-receptors in their snouts._
+* Both players gain 1hp
+
+**Charn vs Thuvix**
+_Charn can read minds, they discover the Thuvix intentions to pilfer parts from their ship._
+* Thuvix loses 1HP
+
+THUVIX INTERACTIONS
+
+**Thuvix vs Thuvix**
+_Two Thuvix, tamper with the fusion core of a space station on an asteroid belt.  However, two Thuvix can never agree on the same thing.  In there bickering and tampering, the disconnect the coolant from the fusion core, and the station goes supernova_
+* Both players lose 10hp
 

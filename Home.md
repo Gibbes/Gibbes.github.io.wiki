@@ -5,7 +5,7 @@ All hail the Benusi.
 **ASHEROG INTERACTIONS**
 
 **Asherog vs Asherog**
-_At long last, on the cold black sea, the destroyer meets a destroyer.  The Asherog have crossed paths with their partner.  They invite each other to a dance.  A death dance.  A destruction ritual.  In their love, the shall shatter the galaxies._
+_At long last, on the cold black sea, the destroyer meets a destroyer.  The Asherog have crossed paths with their partner.  They invite each other to a dance.  A death dance.  A destruction ritual.  In their love, they shall shatter the galaxies._
 * All cards are destroyed.
 
 **Asherog vs Astren**

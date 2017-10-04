@@ -125,4 +125,41 @@ _Leonids believe they are the superior people, the guardians of good and purity.
 _Two oasis ships converge on the void.  Two drifting markets connect: fuse together, and a great trade -a great barter of commerce and material things cycles through the Buzarian vessels.  "Shall we trade friend?" say the Buzari, as items across the cosmos are peddled between the floating cities._
 * Both Buzari Players gain 5HP
 
- 
+Buzari vs Benus
+_A Buzari contacts a Benusi from across the solar system.  "I need you to ship these to the far reaches of the Galaxy.  It'll be worth your trouble."_
+* Benus player gives his card to Buzari player who recieves 5 HP
+
+Buzari vs Charn
+_"What can I sell you friend?  How about this Thangorian silk, it feels nice doesn’t it?  Almost like air.  Many Thangorians will die for this silk, many have probably already.  It's why its so expensive."_
+* Buzari gains 1 HP
+
+**Buzari vs Arka**
+_"Looking for anything specific?  Here look at this gem.  It was mined from the heart of a dead star.  A flawless diamond of such density.  It doesn’t stop glowing.  DON’T TOUCH IT –it’s hot.  I’m not paying for your injuries."_
+* Buzari gains 1HP
+
+**Buzari vs Thuvix**
+_"No I’m sorry, I don’t think I care gravity-generators in my store.  I do sell these carpets that manipulate gravitational waves to levitate however."_
+* Buzari gains 1hp.
+
+Buzari vs Rachnian
+_The pirates waited for the a Trader to wander into their clutches.  Hoping one would be foolish enough to wander into unwatched, unmonitered pockets of the trade-routes.  One such Buzari, young and naïve, new to business and without men for hire found himself surounded by Pirates.  Lost are his riches._
+* Buzari loses 5HP
+* Rachnian gains 5HP
+
+**RACHNIAN INTERACTIONS**
+
+**Rachnian vs Benus**
+_The space-trucker slips across the galaxy with hefty shipment.  He is a fat, juicy target for Rachnian pirates.  As it would have it, the Rachnians blink to the Benusi vessel.  The Benusi however, knows his routes like the back of his flipper.  He initiates a blind jump and gets out of danger._
+* Rachnian steals 3HP
+* Or Benusi rerolls
+
+**Rachnian vs everything else**
+_A vox message enters the aliens ship.  It is a fuzzy, spider like creature, demanding in the galactic language, “Hand us your most prized possessions and we won’t throw you out into the cold void.”_
+* Rachnians steal 1hp from all other races.
+
+**Rachnian vs Rachnian**
+_Usually there is only one Rachnian allowed on one ship at a time.  And usually that Rachnian is captain.  For two Rachnians to meet each other on the same ship would only mean two things: the Rachnians are lovers meeting for the first time, or they are dueling for posession of the others crew._
+* If you choose lovers.  The rachnians fly off with each other and they will be removed from both decks.
+* If you choose fight.  Then they roll for winner (50%).  Winner beats the other card/destroys it.
+
+

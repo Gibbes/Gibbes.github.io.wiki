@@ -72,10 +72,57 @@ _In a free space port.  The Suronian walks into a bar, looking for hire.  He’s
 * The Rachnian player gains an extra Suronian card.
 * The Suronian player gains 5 health.
 
-Suronian vs. Suronian
+**Suronian vs. Suronian**
 _Two Suronians cross paths.  They are strangers to each other.  And they may have not seen another Suronian for a long vagrancy if they are wandering mercenaries.  To honor their culture, they duel, not to the death_
 * Both Suronian players lose 1 hp
 
+**Suronian vs. Leonid**
+_A Suronian vessel spots a Leonid slave-ship en-route to a planet.  The Suronians ram the Leonid ship,and board it.  They liberate their own people, as well as the other strange aliens enslaved by the Leonids._
+The Leonid player loses 1HP and all his enslaved cards.
+All enslaved cards return to the Suronian player.
 
+**Suronian vs. Buzari**
+_The Buzari put up a post for Suronian mercenaries to help protect their assets.  Suronian mercenaries flock to the system.  Impressed by their might, the Buzari hire the mercenaries. _
+* The Buzari player gains 2 Suronian cards.
+* The Suronian player gains 5HP
 
+**Suronian vs. Benus**
+_A Benusian is on his normal delivery route with his precious cargo.  On his way, he finds a Suronian Mercenary.  The Suronian offers to be his protect him from pirates on the space routes for payment.  The Benusian gives him the “universal bird.”  The Suronian punches the Benusian._
+* Benus player loses 1HP.
 
+**Suronian vs. Thuvix**
+_The Suronians stop by a Thuvix station for repairs.  The Thuvix do work on the Suronian cruisers, making the ships as good as new.  The thuvix however, decided to borrow some “unnecessary parts”._
+Suronian player looses 1 health.
+
+**Suronian vs. Charn**
+_A Suronian meets a Charn working similar jobs as security for the Astren galactic council. Being both carnivorous species, they bond over their love of meat-foods.  They end up having a friendly barbeque full of large roasted animals._
+* Both players gain 1HP
+
+**Suronian vs Arka**
+_A Suronian cruiser crosses with an Arkan Library-ship.  To the Suronians, the Arka are just “a bunch of nerds.”  They offer the Arka protection for a price.  The Arka reject their offer.  So the Suronians then demonstrate why they needed protection._
+* Arka player loses 2HP
+
+**LEONID INTERACTIONS**
+
+**Leonid vs Rachnian**
+_The Rachnian Space Pirate slips out of the asteroid belt onto the Leonid Slave-Ship.  The Leonids are no match as the star-jackals cripple its engines, hack its defenses and dock for a good boarding.  The space pirates flood into the ship, blasting the Leonids till they surrender.  They find a hold full of slaves.  New members for their crew._
+* Leonid player loses all stolen cards.
+
+**Leonid vs Leonid**
+_The lion-like alien brags about the good behavior of his slaves with another Leonid.  The other Leonid however doubts their obedience and claims his slaves are more civilized.  They decide to trade slaves to see whose are the most well mannered._
+* The players trade cards kidnapped by Leonids.
+* If a player has no kidnapped cards then both players get 1 hp.
+_The lion-like alien brags about the good behavior of his slaves with another Leonid.  The other Leonid however doubts their obedience and claims his slaves are more civilized.  They decide to trade slaves to see whose are the most well mannered.  It turns out one of the Leonids lied about having slaves, so the other Leonid decides to treat him to tea 
+ only to further flaunt his servile possessions in front of his fellow_
+
+**Leonid vs Everything Else Not Mentioned**
+_Leonids believe they are the superior people, the guardians of good and purity.  To them, the stars are begging for their paws to reach out claim superiority.  They consider themselves surrounded by inferior worlds, begging for guidance.  Which is their favorite way to justify slavery and opression._
+* Leonids will take a card from the player, and never give it back.
+
+**BUZARI INTERACTIONS**
+
+**Buzari vs Buzari**
+_Two oasis ships converge on the void.  Two drifting markets connect: fuse together, and a great trade -a great barter of commerce and material things cycles through the Buzarian vessels.  "Shall we trade friend?" say the Buzari, as items across the cosmos are peddled between the floating cities._
+* Both Buzari Players gain 5HP
+
+ 
